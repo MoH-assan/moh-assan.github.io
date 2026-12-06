@@ -1,0 +1,38 @@
+{
+  "edition": "2026-12-06",
+  "lab_source_commit": "df3e43cf0093d92af5b161cd5fd98e825a2196b5",
+  "week_one_pdf_sha256": "5d42e411e74b94d513684ae1fa16ade56fc7451dd6adc745c07217482ca4d96d",
+  "evidence_slides": {
+    "brake-assumptions": {
+      "frame_id": 61,
+      "slide": 19
+    },
+    "week1-check-in": {
+      "frame_id": 83,
+      "slide": 37
+    }
+  },
+  "files": {
+    "brake-assumptions.pdf": "8ca81d341bcb49b3c7bc88d375588286fcd04c66226fc558ccac2b6606da4412",
+    "course.css": "8b0103547187ff90c762c142f6d3970cb04f13274ffdef9166b90b67436941f3",
+    "index.html": "cc574229116608f81be3e9416c460380b9ba0f8b1132a3cadab8033b1de3714c",
+    "Labs/index.html": "580e2b20fe69612d1493173c36a69a35b835e629811de607324443c005454098",
+    "Labs/media/week-02-pages-1.webp": "39746a81fb5237052d9ff68174dd8b079a42540e8bd0e17b4c03bffd501ce705",
+    "Labs/media/week-02-pages-11.webp": "c8e9886017db344aef92c5a65706e400e44338fd893d1324297bb9dbe1e41a86",
+    "Labs/media/week-02-pages-16.webp": "badee12a4f10c2bafbc0cd39980707177c48ec98ec5d46a4d172f1f241a7165e",
+    "Labs/media/week-02-pages-21.webp": "d577ca93d0506fc7f55eb165160fecfa93b0230eb7fd0a8b0070607f36993673",
+    "Labs/media/week-02-pages-26.webp": "5f4ef237d4946c91b3345d2a0e1de5589199f1da2bee5c5065082314b7eb62f9",
+    "Labs/media/week-02-pages-31.webp": "8527cd33a66c89c06cd638e689596c052da89a1b172b01f60bce0b6dd4ee02f3",
+    "Labs/media/week-02-pages-36.webp": "4cd016272b6c42552b5aa0275f9d0ad8d389cf03b041910f3cae08c2830ac2cc",
+    "Labs/media/week-02-pages-41.webp": "139b216a337cb4d85a8aa837bb665697cb023cec61f2e6513bace1fff4e6b617",
+    "Labs/media/week-02-pages-46.webp": "b3475fc0b84fac866e44b55fae7834c1eb04e97d42189ca5f20f7041cfa70c8a",
+    "Labs/media/week-02-pages-6.webp": "388a8608c4dea0319cb9ab86a01d2e09a7db98e05b8ab5c11f3f99985d1dee72",
+    "Labs/reliability-activities.css": "7dadadad9377b3357dc40ff4e15502f161c23cf4a36d3bb3fcceab0df06e5e08",
+    "Labs/reliability-activities.html": "0bde0f1c0a93bf321456db0892c5b59951dbf68c68cf38eaba8c7a23e9c423ef",
+    "Labs/reliability-activities.js": "271ba615ec5870cead16a9f3f0e0cc4fe69b6de2e5247e418525bf0c141e988d",
+    "Labs/slide-preview.css": "bea9017b437dacc6c6b8b32201aed6d740e76c34ccff1066e577a588453ea091",
+    "Labs/slide-preview.js": "87c5562da95e29a2699f14a132d15db0cdd8b8f514c41be5569eae423a680fea",
+    "Slides/02_Reliability.pdf": "1b37157a8fb3e72f512813afdafc370c4f0e17e52c33204fc973d1e0aaf92f19",
+    "week1-check-in.pdf": "bd4ff40f45a3f6d6b7393961941b504a47bcddd3114700e1c4502680f6243374"
+  }
+}
