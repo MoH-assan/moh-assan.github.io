@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-06",
   "mode": "current-equivalents",
-  "week_one_pdf_sha256": "77895e11d0860605ac8fd25de7fc4d1301daf69af1b0b19d100451e10f5d262a",
+  "week_one_pdf_sha256": "d3f18f121d3675af0d99ab54630822e17ad6dd782c525339da74af52cbef623d",
   "evidence_slides": {
     "brake-assumptions": {
       "frame_id": 61,
@@ -17,8 +17,8 @@
   "files": {
     "Labs/index.html": "9e058fa7d8be47fcd1320dbdb5510275ebf6b11e8167cb1b0a3e8ba0968305e0",
     "Labs/reliability-activities.html": "bf5ae008969e2009cc2fb7f5d391ec2f8bb5dfd0b2d9d09d0b6acac9ef829c1e",
-    "brake-assumptions.pdf": "2d35a666511f0d057600c462c538f487eee3893786d89c6493266e291e34200b",
+    "brake-assumptions.pdf": "0cbb6cfaf970f8b554a96fa85bddb68727262a8cad5b22548b1892434c305f35",
     "index.html": "5de2a993060856073cfeba7ddaf80533ab8a842719c964433c691ac2f0b8b5f7",
-    "week1-check-in.pdf": "82cb564754a1fd4c428426c6f1386b8e4aaaa373b1308212ad1d56723a075668"
+    "week1-check-in.pdf": "1d18d9e5df01da2c1e53b5ca451424de51b0ce323c6e949c612454e47a10d2fe"
   }
 }
